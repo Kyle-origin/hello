@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2f6f4e">
+<title>이번 주 점심 메뉴</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --text: #1f2733;
+    --muted: #5b6775;
+    --line: #dde2e9;
+    --accent: #2f6f4e;
+    --accent-soft: #e6f0ea;
+    --weekend-bg: #f7f5ef;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 24px 16px 40px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+      "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  header {
+    background: var(--accent);
+    color: #ffffff;
+    border-radius: 16px;
+    padding: 24px 20px;
+    margin-bottom: 16px;
+  }
+  header h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+  header p {
+    margin: 0;
+    font-size: 15px;
+    opacity: 0.95;
+  }
+  .badge {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #ffffff;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }
+  .menu-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 16px rgba(20, 35, 25, 0.06);
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px 12px;
+    margin-bottom: 8px;
+  }
+  .day {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .date {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .menu-name {
+    margin: 0 0 6px;
+    font-size: 22px;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+  .note {
+    margin: 0;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .weekend {
+    background: var(--weekend-bg);
+    border: 1px solid #e7e1d4;
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .weekend h2 {
+    margin: 0 0 10px;
+    font-size: 17px;
+    color: #4a4436;
+  }
+  .weekend p {
+    margin: 0;
+    font-size: 15px;
+    color: #5b5648;
+  }
+  .weekend ul {
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 6px;
+    font-size: 15px;
+  }
+  .weekend li::before {
+    content: "· ";
+    color: #8b8270;
+  }
+  footer {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  @media (min-width: 600px) {
+    body { padding: 32px 24px 48px; }
+    header { padding: 30px 28px; }
+    header h1 { font-size: 26px; }
+    .menu-name { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>이번 주 점심 메뉴</h1>
+      <p>2026년 12월 21일(월) ~ 12월 27일(일)</p>
+      <span class="badge">후보 5개</span>
+    </header>
+
+    <ul class="list">
+      <li class="menu-card">
+        <div class="meta">
+          <span class="day">월요일</span>
+          <span class="date">12월 21일(월)</span>
+        </div>
+        <h2 class="menu-name">돈까스 정식</h2>
+        <p class="note">든든한 한 끼</p>
+      </li>
+      <li class="menu-card">
+        <div class="meta">
+          <span class="day">화요일</span>
+          <span class="date">12월 22일(화)</span>
+        </div>
+        <h2 class="menu-name">비빔밥</h2>
+        <p class="note">채소 위주 담백한 메뉴</p>
+      </li>
+      <li class="menu-card">
+        <div class="meta">
+          <span class="day">수요일</span>
+          <span class="date">12월 23일(수)</span>
+        </div>
+        <h2 class="menu-name">카레라이스</h2>
+        <p class="note">따뜻하게 먹기 좋은 메뉴</p>
+      </li>
+      <li class="menu-card">
+        <div class="meta">
+          <span class="day">목요일</span>
+          <span class="date">12월 24일(목)</span>
+        </div>
+        <h2 class="menu-name">순두부찌개</h2>
+        <p class="note">국물 메뉴</p>
+      </li>
+      <li class="menu-card">
+        <div class="meta">
+          <span class="day">금요일</span>
+          <span class="date">12월 25일(금)</span>
+        </div>
+        <h2 class="menu-name">국밥</h2>
+        <p class="note">따뜻하게 마무리하는 메뉴</p>
+      </li>
+    </ul>
+
+    <section class="weekend" aria-labelledby="weekend-title">
+      <h2 id="weekend-title">주말</h2>
+      <p>12월 26일(토) ~ 12월 27일(일)은 메뉴 후보가 없습니다.</p>
+      <ul>
+        <li>12월 26일(토)</li>
+        <li>12월 27일(일)</li>
+      </ul>
+    </section>
+
+    <footer>외부 라이브러리나 CDN 없이 만든 단일 HTML 파일입니다.</footer>
+  </main>
+</body>
+</html>

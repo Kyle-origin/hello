@@ -1,0 +1,4 @@
+1. 이름과 소개: 이종명
+2. 주요 경험: 자동차부품업계에서 Project Manager 4년, Project Coordinator 3년, Engineering Manager 4년 경력
+3. AI에게 맡기고 싶은 일: 실무자가 칼퇴 할 수 있는 유용한 agent 만들기
+4. 만들고 싶은 앱: 귀찮은 일을 해결해 주는 앱

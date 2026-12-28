@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이번 주 점심 메뉴 후보</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --text: #1f2733;
+    --muted: #5b6775;
+    --line: #dde2e9;
+    --accent: #2f6f4e;
+    --accent-soft: #e6f0ea;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+      "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+    line-height: 1.5;
+  }
+  .card {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(20, 35, 25, 0.08);
+    overflow: hidden;
+  }
+  header {
+    background: var(--accent);
+    color: #ffffff;
+    padding: 24px 28px;
+  }
+  header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+    letter-spacing: -0.01em;
+  }
+  header p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.92;
+  }
+  .badge {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    font-size: 12px;
+  }
+  .table-wrap { overflow-x: auto; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+  caption {
+    caption-side: top;
+    text-align: left;
+    padding: 18px 28px 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  th, td {
+    padding: 14px 28px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  thead th {
+    background: #fafbfc;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+  tbody tr:nth-child(even) { background: #fbfcfd; }
+  tbody tr:hover { background: var(--accent-soft); }
+  tbody tr:last-child td { border-bottom: none; }
+  .day { font-weight: 700; white-space: nowrap; }
+  .menu { font-weight: 600; }
+  .note { color: var(--muted); font-size: 14px; }
+  footer {
+    padding: 16px 28px 20px;
+    font-size: 12px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>이번 주 점심 메뉴 후보</h1>
+      <p>2026년 12월 21일(월) ~ 12월 27일(일)</p>
+      <span class="badge">후보 5개</span>
+    </header>
+
+    <div class="table-wrap">
+      <table>
+        <caption>요일별 점심 메뉴 제안</caption>
+        <thead>
+          <tr>
+            <th scope="col">요일</th>
+            <th scope="col">메뉴</th>
+            <th scope="col">참고</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="day">월요일 (12/21)</td>
+            <td class="menu">돈까스 정식</td>
+            <td class="note">든든한 한 끼</td>
+          </tr>
+          <tr>
+            <td class="day">화요일 (12/22)</td>
+            <td class="menu">비빔밥</td>
+            <td class="note">채소 위주 담백한 메뉴</td>
+          </tr>
+          <tr>
+            <td class="day">수요일 (12/23)</td>
+            <td class="menu">카레라이스</td>
+            <td class="note">따뜻하게 먹기 좋은 메뉴</td>
+          </tr>
+          <tr>
+            <td class="day">목요일 (12/24)</td>
+            <td class="menu">순두부찌개</td>
+            <td class="note">국물 메뉴</td>
+          </tr>
+          <tr>
+            <td class="day">금요일 (12/25)</td>
+            <td class="menu">국밥</td>
+            <td class="note">따뜻하게 마무리하는 메뉴</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer>외부 라이브러리 없이 만든 단일 HTML 파일입니다.</footer>
+  </main>
+</body>
+</html>
